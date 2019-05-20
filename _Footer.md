@@ -1,1 +1,0 @@
-![Diagrama de flujo](0f8897f)
