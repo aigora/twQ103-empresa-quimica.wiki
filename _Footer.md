@@ -1,0 +1,1 @@
+![Diagrama de flujo](594234fe6fe947305e9718e7c72e5ee37c64b9ec)
