@@ -1,4 +1,4 @@
-
+![Logo](https://github.com/aigora/twQ103-empresa-quimica/blob/master/logo.png)
 ![Diagrama de flujo](https://github.com/aigora/twQ103-empresa-quimica/blob/master/diagrma%20de%20flujo.png)
 
 _Los objetivos de la empresa son los siguientes:_
