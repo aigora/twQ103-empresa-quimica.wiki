@@ -8,7 +8,7 @@
 * 	Además, el menú permite la opción deber tanto el inventario y el stock de los productos químicos que se tratan en la empresa.
 * 	Por otro lado, se da la opción de poder ver cuál es la plantilla de trabajadores que posee dicha compañía y así poder ver cuáles son sus necesidades entorno a la eficiencia de sus trabajadores.
 
-**Uso del programa **
+**USO DEL PROGRAMA**
 
 Una vez inicializado el programa, este ofrecerá un menú con las diferentes opciones que el usuario podrá elegir. En primer lugar, el jefe de la empresa tendrá la opción de contratar trabajadores, pidiéndole el nombre, el apellido, el DNI y el teléfono del trabajado. Esto lo hará a través de un fichero. Por otro lado, en segundo lugar, podrá de la misma manera despedir a un trabajador. Esta opción también utilizará un fichero. En tercer lugar, aparecerá la opción de vender productos, los cuales se encuentran almacenados en el stock de la empresa. En cuarto lugar, se podrán comprar productos.  Finalmente, en las dos últimas opciones del menú se podrá consultar el stock de los productos químicos y revisar la plantilla de trabajadores. Aunque si no se quiere ejecutar ninguna de estas 6 opciones, podrá salirse del programa de la empresa química. Por otro lado, cada vez que se ejecute una de estas 6 opciones, volverá a aparecer el menú dando de nuevo a elegir la opción deseada.
 
