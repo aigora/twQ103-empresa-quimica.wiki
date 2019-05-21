@@ -10,7 +10,13 @@
 
 **USO DEL PROGRAMA**
 
-Una vez inicializado el programa, este ofrecerá un menú con las diferentes opciones que el usuario podrá elegir. En primer lugar, el jefe de la empresa tendrá la opción de contratar trabajadores, pidiéndole el nombre, el apellido, el DNI y el teléfono del trabajado. Esto lo hará a través de un fichero. Por otro lado, en segundo lugar, podrá de la misma manera despedir a un trabajador. Esta opción también utilizará un fichero. En tercer lugar, aparecerá la opción de vender productos, los cuales se encuentran almacenados en el stock de la empresa. En cuarto lugar, se podrán comprar productos.  Finalmente, en las dos últimas opciones del menú se podrá consultar el stock de los productos químicos y revisar la plantilla de trabajadores. Aunque si no se quiere ejecutar ninguna de estas 6 opciones, podrá salirse del programa de la empresa química. Por otro lado, cada vez que se ejecute una de estas 6 opciones, volverá a aparecer el menú dando de nuevo a elegir la opción deseada.
+Una vez inicializado el programa, este ofrecerá un menú con las diferentes opciones que el usuario podrá elegir:
+1. EL jefe tiene la posibilidad de contratar personal, el programa le pedirá por pantallas los siguientes datos del nuevo empleado: el nombre, el apellido, DNI y teléfono de contacto.
+1. El jefe puede despedir a sus empleados, el programa solo le pedirá el nombre del que desea despedir y se le cambiará de un 1 a 0 en el fichero. 
+1. El jefe puede comprar productos para su empresa de química, puede comprar: Ácido sulfúrico insertando el código 1515,  ácido nítrico con el código 9191 y etanol con el código 3131.
+1. El jefe puede vender productos de su empresa de química, puede comprar: Ácido sulfúrico insertando el código 1515,  ácido nítrico con el código 9191 y etanol con el código 3131.
+1. El jefe puede comprobar el stock de productos que tiene en su almacen.
+1. El jefe puede comprobar la lista de trabajadores de su empresa, si aparece un 1 al lado de cada trabajador es que sigue trabajando en su empresa y si aparece un 0 es que fue despedido.
 
 **ELABORACIÓN DEL TRABAJO:**
 
